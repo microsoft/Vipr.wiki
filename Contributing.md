@@ -41,7 +41,7 @@ The general rule we follow is "use Visual Studio defaults".
 
 # Commits
 
-Please format commit messages as follows (based on this excellent post):
+Please format commit messages as follows (based on this [excellent post](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)):
 
     Summarize change in 50 characters or less
     
