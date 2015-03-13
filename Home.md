@@ -35,12 +35,12 @@ Once you've built Vipr you run the tool from the command line:
 
 You can modify Vipr's behavior with command-line options.
 
-| Option                     | Description |
+| Option                                | Description |
 | ------------------------------------- | ----------- |
-| --reader=<readerName>      | Use the reader defined in the specified assembly. The default is ODataReader.v4.                                   |
-| --writer=<writerName>      | Use the client library writer defined in the specified assembly. The default is CSharpWriter.                       |
-| --outputPath=<outputPath>  | Write the generated client library to the specified path. The default is the current directory.                     |
-| --modelExport=<exportPath> | Write the internal OCDM model as a JSON file to the specified directory. If this option is not specified, the JSON file is not written. |
+| --reader=<readerName>             | Use the reader defined in the specified assembly. The default is ODataReader.v4.                                   |
+| --writer=<writerName>             | Use the client library writer defined in the specified assembly. The default is CSharpWriter.                       |
+| --outputPath=<outputPath>         | Write the generated client library to the specified path. The default is the current directory.                     |
+| --modelExport=<exportPath>        | Write the internal OCDM model as a JSON file to the specified directory. If this option is not specified, the JSON file is not written. |
 
 
 
