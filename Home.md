@@ -1,14 +1,13 @@
-#Vipr: Client Library generation toolkit
+# Vipr: Client Library generation toolkit
 
 Vipr is an extensible toolkit for generating Web service client library. Vipr is highly extensible, enabling you to adapt it to new Web service description languages and to create libraries for new target platforms.
 
-[Build and run Vipr](#bk_buildAndRunVipr)
+[Build and run Vipr](#build-and-run-vipr)
 
-[Configuration file settings](#bk_configurationFile)
+[Configuration file settings](#configuring-the-csharp-writer)
 
 
-<a address="bk_buildAndRun" />
-##Build and run Vipr
+## Build and run Vipr
 
 You can build and run Vipr from Visual Studio or from the command line. You'll need one of the following installed:
 
@@ -44,28 +43,28 @@ You can modify Vipr's behavior with command-line options.
 
 
 
-<a address="bk_configurationFile" />
-##Configuring the CSharpWriter
+## Configuring the CSharpWriter
 
 The C# code client library writer can be configured using a `CSharpWriterSettings.json` file in a directory called `.config`. The structure of the JSON file is:
 
+```json
+{
+  "OdcmNamespaceToProxyNamespace": 
+  { 
+    "<OdcmNamespace>" : "<ProxyNamespace>"
+  },
+  "OdcmClassNameToProxyClassName" :
+  {
+    "<OdcmNamespace>" :
     {
-        
-        "OdcmNamespaceToProxyNamespace": 
-            { 
-                "<OdcmNamespace>" : "<ProxyNamespace>"
-            },
-        "OdcmClassNameToProxyClassName" :
-            {
-                "<OdcmNamespace>" :
-                    {
-                        "<OdcmEntity>" : "<ProxyClassName>"
-                    }
-            },
-        "NamspacePrefix":"<string>",
-        "OmitUpcastMethods":"<false | true>",
-        "ForcePropertyPascalCasing":"<true | false>"
+      "<OdcmEntity>" : "<ProxyClassName>"
     }
+  },
+  "NamspacePrefix":"<string>",
+  "OmitUpcastMethods":"<false | true>",
+  "ForcePropertyPascalCasing":"<true | false>"
+}
+```
 
 | Configuration Setting         | Description |
 | ----------------------------- | ----------- |
